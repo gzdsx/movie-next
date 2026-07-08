@@ -12,7 +12,8 @@
     "success": "Success",
     "error": "Error",
     "backHome": "Back to Home",
-    "more": "More"
+    "more": "More",
+    "siteSlogan": "Free HD Movies & TV Series"
   },
   "nav": {
     "home": "Home",
@@ -175,8 +176,69 @@
     "allTypes": "All Types",
     "allYears": "All Years",
     "allCountries": "All Countries",
+    "allRegions": "All Regions",
+    "allTags": "All Types",
+    "allMatches": "All Matches",
     "filter": "Filter",
-    "reset": "Reset"
+    "reset": "Reset",
+    "byYear": "By Year",
+    "byRegion": "By Region",
+    "byPlot": "By Plot",
+    "byMatch": "By Match",
+    "recentUpdates": "Recent Updates",
+    "latestMovies": "Latest Movies",
+    "hotMovies": "Popular Movies"
+  },
+  "searchPage": {
+    "title": "Search",
+    "recentUpdates": "Recent Updates",
+    "mostPlayed": "Most Played",
+    "placeholder": "Search movies..."
+  },
+  "auth": {
+    "loginTitle": "Sign In",
+    "registerTitle": "Sign Up",
+    "username": "Username",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "login": "Sign In",
+    "register": "Sign Up",
+    "accountPlaceholder": "Email / Phone"
+  },
+  "video": {
+    "deleted": "This video has been removed",
+    "backHome": "Back to Home",
+    "episodes": "Episodes",
+    "like": "Like",
+    "share": "Share",
+    "comments": "Comments",
+    "postComment": "Post Comment",
+    "commentPlaceholder": "Write your comment...",
+    "related": "Related"
+  },
+  "footer": {
+    "brand": "XiaoMa Video",
+    "brandDesc": "A professional online video platform offering the latest and most popular movies, TV series, variety shows and more.",
+    "quickLinks": "Quick Links",
+    "categories": "Categories",
+    "help": "Help Center",
+    "about": "About Us",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "contact": "Contact Us"
+  },
+  "meta": {
+    "home": "Home",
+    "film": "Movies",
+    "tv": "TV Series",
+    "variety": "Variety",
+    "anime": "Anime",
+    "documentary": "Documentary",
+    "match": "Sports",
+    "search": "Search",
+    "login": "Sign In",
+    "register": "Sign Up"
   },
   "pages": {
     "title": "Title",

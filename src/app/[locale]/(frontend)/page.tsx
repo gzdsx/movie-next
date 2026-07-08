@@ -2,6 +2,7 @@ import {apiGet} from "@/lib/api";
 import MovieList from "@/components/MovieList";
 import AdsenseBanner from "@/components/AdsenseBanner";
 import HeroCarousel from "@/components/frontend/HeroCarousel";
+import {getTranslations} from "next-intl/server";
 
 const getLatestMovies = async () => {
     try {
@@ -40,16 +41,16 @@ const getSlides = async () => {
 
 
 export default async function Home() {
+    const t = await getTranslations('filter');
     const latestMovies = await getLatestMovies();
     const popularMovies = await getPopularMovies();
     const slides = await getSlides();
-    //await getIps();
     return (
         <>
             <HeroCarousel slides={slides}/>
             <div className="container mx-auto px-4 py-8">
-                <MovieList title="最近更新" movies={latestMovies}/>
-                <MovieList title="热门影片" movies={popularMovies}/>
+                <MovieList title={t('recentUpdates')} movies={latestMovies}/>
+                <MovieList title={t('hotMovies')} movies={popularMovies}/>
             </div>
             <AdsenseBanner dataAdSlot="9313405668"/>
         </>

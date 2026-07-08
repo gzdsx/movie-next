@@ -3,13 +3,22 @@ import {apiGet} from "@/lib/api";
 import MovieList from "@/components/MovieList";
 import MoviePagination from "@/components/MoviePagination";
 import {Search} from "lucide-react";
-import Link from "next/link";
+import {Link} from '@/i18n/navigation';
+import {getTranslations} from "next-intl/server";
+import {getAlternates} from '@/i18n/alternates';
 
-export const metadata: Metadata = {
-    title: "搜索-小马影视",
-    keywords: "视频,视频分享,视频播放,美剧,Netflix网剧,HBO网剧",
-    description: "美剧,韩剧,日剧,泰剧,泰剧,大陆剧,全球综艺和电影第一时间为您呈现,10万+全球最新的影视作品免费在线观看.",
-};
+export async function generateMetadata(
+    {params}: { params: Promise<{ locale: string }> }
+): Promise<Metadata> {
+    const {locale} = await params;
+    const t = await getTranslations({locale, namespace: 'meta'});
+    return {
+        title: `${t('search')} - ${t('home')}`,
+        keywords: "视频,视频分享,视频播放,美剧,Netflix网剧,HBO网剧",
+        description: "美剧,韩剧,日剧,泰剧,泰剧,大陆剧,全球综艺和电影第一时间为您呈现,10万+全球最新的影视作品免费在线观看.",
+        alternates: getAlternates('/search', locale)
+    };
+}
 
 const getMovies = async (page: number, params?: any) => {
     try {
@@ -23,6 +32,7 @@ const getMovies = async (page: number, params?: any) => {
 };
 
 export default async function Page({searchParams}: any) {
+    const t = await getTranslations('searchPage');
     const {page = 1, q = '', orderby = ''} = await searchParams;
     const {items: movies, total} = await getMovies(page, {q, orderby});
     return (
@@ -33,7 +43,7 @@ export default async function Page({searchParams}: any) {
                         type="text"
                         name={'q'}
                         defaultValue={q}
-                        placeholder="搜索影片..."
+                        placeholder={t('placeholder')}
                         className="bg-gray-800 text-white px-4 py-2.5 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-red-500"
                     />
                     <button
@@ -46,14 +56,14 @@ export default async function Page({searchParams}: any) {
             <div className="container mx-auto px-4 py-8">
                 <div className="flex gap-x-4 mb-4 border-bottom border-gray-600 pb-4">
                     <Link
-                        href={`/search?q=${q}`}
+                        href={{pathname: '/search', query: {q}}}
                         className={`border rounded px-2 py-1 text-white ${orderby !== 'views' ? 'bg-red-400 border-red-400' : 'bg-gray-800 border-gray-800'}`}
                     >
-                        <span className="text-sm">最近更新</span>
+                        <span className="text-sm">{t('recentUpdates')}</span>
                     </Link>
-                    <Link href={`/search?q=${q}&orderby=views`}
+                    <Link href={{pathname: '/search', query: {q, orderby: 'views'}}}
                           className={`border rounded px-2 py-1 text-white ${orderby === 'views' ? 'bg-red-400 border-red-400' : 'bg-gray-800 border-gray-800'}`}>
-                        <span className="text-sm">播放最多</span>
+                        <span className="text-sm">{t('mostPlayed')}</span>
                     </Link>
                 </div>
                 <MovieList movies={movies}/>

@@ -1,7 +1,7 @@
 'use client';
 
 import ReactPlayer from "react-player";
-import {useRouter} from 'next/navigation';
+import {useRouter} from '@/i18n/navigation';
 
 interface VideoPlayerProps {
     src: string;

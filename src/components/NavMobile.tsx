@@ -2,21 +2,25 @@
 
 import {useState} from 'react';
 import {Menu, X, Home, Film, Tv, Radio, Zap, BookOpen, Trophy} from 'lucide-react';
-import Link from "next/link";
+import {Link, usePathname} from '@/i18n/navigation';
+import {useTranslations} from 'next-intl';
+import LanguageSwitcher from "@/components/frontend/LanguageSwitcher";
 
 const navItems = [
-    {name: '首页', href: '/', icon: Home},
-    {name: '电影', href: '/film', icon: Film},
-    {name: '电视剧', href: '/tv', icon: Tv},
-    {name: '综艺', href: '/variety', icon: Radio},
-    {name: '动漫', href: '/anime', icon: Zap},
-    {name: '纪录片', href: '/documentary', icon: BookOpen},
-    {name: '体育赛事', href: '/match', icon: Trophy},
+    {key: 'home', href: '/', icon: Home},
+    {key: 'movies', href: '/film', icon: Film},
+    {key: 'tv', href: '/tv', icon: Tv},
+    {key: 'variety', href: '/variety', icon: Radio},
+    {key: 'anime', href: '/anime', icon: Zap},
+    {key: 'documentary', href: '/documentary', icon: BookOpen},
+    {key: 'sports', href: '/match', icon: Trophy},
 ];
 
 const NavMobile = () => {
     const [isOpen, setIsOpen] = useState(false);
     const [searchQuery, setSearchQuery] = useState('');
+    const pathname = usePathname();
+    const t = useTranslations('nav');
 
     return (
         <div className="md:hidden bg-black/95 backdrop-blur-lg border-b border-gray-800 sticky top-0 z-50">
@@ -29,7 +33,7 @@ const NavMobile = () => {
                     <div className="relative">
                         <input
                             type="text"
-                            placeholder="搜索..."
+                            placeholder={t('searchPlaceholder')}
                             value={searchQuery}
                             onChange={(e) => setSearchQuery(e.target.value)}
                             className="bg-gray-900 text-white text-sm px-4 py-2 pr-10 min-w-20 rounded-full border border-gray-700 focus:border-red-600 focus:outline-none w-32 focus:w-48 transition-all duration-300"
@@ -41,6 +45,7 @@ const NavMobile = () => {
                             </svg>
                         </button>
                     </div>
+                    <LanguageSwitcher/>
                 </div>
                 <button
                     onClick={() => setIsOpen(!isOpen)}
@@ -55,13 +60,13 @@ const NavMobile = () => {
                     <nav className="py-2">
                         {navItems.map((item) => (
                             <Link
-                                key={item.name}
+                                key={item.href}
                                 href={item.href}
                                 className="flex items-center gap-3 px-4 py-3 text-gray-300 hover:text-white hover:bg-gray-800 transition-colors"
                                 onClick={() => setIsOpen(false)}
                             >
                                 <item.icon className="w-5 h-5 text-red-500"/>
-                                <span className="font-medium">{item.name}</span>
+                                <span className="font-medium">{t(item.key)}</span>
                             </Link>
                         ))}
                     </nav>
@@ -72,5 +77,3 @@ const NavMobile = () => {
 };
 
 export default NavMobile;
-
-

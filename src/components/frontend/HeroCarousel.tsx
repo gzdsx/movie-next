@@ -8,6 +8,7 @@ import {
 } from "@/components/ui/carousel"
 import Autoplay from "embla-carousel-autoplay"
 import {useRef, useState} from "react";
+import {Link} from '@/i18n/navigation';
 
 export interface Slide {
     id: number;
@@ -47,9 +48,9 @@ const HeroCarousel = ({slides}: HeroCarouselProps) => {
                 {
                     slides.map((slide) => (
                         <CarouselItem key={slide.id}>
-                            <a href={slide.link} target="_blank">
+                            <Link href={slide.link} target="_blank">
                                 <img src={slide.thumbnail} alt={slide.title} className="w-full h-[40vw] object-cover"/>
-                            </a>
+                            </Link>
                         </CarouselItem>
                     ))
                 }

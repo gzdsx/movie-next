@@ -12,7 +12,8 @@
         "success": "操作成功",
         "error": "操作失败",
         "backHome": "返回首页",
-        "more": "更多"
+        "more": "更多",
+        "siteSlogan": "电影电视剧高清完整视频免费在线观看"
     },
     "nav": {
         "home": "首页",
@@ -176,8 +177,69 @@
         "allTypes": "全部类型",
         "allYears": "全部年份",
         "allCountries": "全部国家",
+        "allRegions": "全部地区",
+        "allTags": "全部类型",
+        "allMatches": "全部赛事",
         "filter": "筛选",
-        "reset": "重置"
+        "reset": "重置",
+        "byYear": "按年份",
+        "byRegion": "按地区",
+        "byPlot": "按剧情",
+        "byMatch": "按赛事",
+        "recentUpdates": "最近更新",
+        "latestMovies": "最新影片",
+        "hotMovies": "热门影片"
+    },
+    "searchPage": {
+        "title": "搜索",
+        "recentUpdates": "最近更新",
+        "mostPlayed": "播放最多",
+        "placeholder": "搜索影片..."
+    },
+    "auth": {
+        "loginTitle": "用户登录",
+        "registerTitle": "用户注册",
+        "username": "用户名",
+        "email": "邮箱",
+        "password": "密码",
+        "confirmPassword": "确认密码",
+        "login": "登录",
+        "register": "注册",
+        "accountPlaceholder": "邮箱/手机号"
+    },
+    "video": {
+        "deleted": "视频已被删除",
+        "backHome": "返回首页",
+        "episodes": "剧集",
+        "like": "点赞",
+        "share": "分享",
+        "comments": "评论",
+        "postComment": "发表评论",
+        "commentPlaceholder": "发表你的评论...",
+        "related": "相关推荐"
+    },
+    "footer": {
+        "brand": "小马影视",
+        "brandDesc": "专业的在线视频平台，为您提供最新最热门的电影、电视剧、综艺等内容。",
+        "quickLinks": "快速链接",
+        "categories": "分类",
+        "help": "帮助中心",
+        "about": "关于我们",
+        "terms": "使用条款",
+        "privacy": "隐私政策",
+        "contact": "联系我们"
+    },
+    "meta": {
+        "home": "首页",
+        "film": "电影",
+        "tv": "电视剧",
+        "variety": "综艺",
+        "anime": "动漫",
+        "documentary": "纪录片",
+        "match": "体育赛事",
+        "search": "搜索",
+        "login": "登录",
+        "register": "注册"
     },
     "pages": {
         "title": "标题",

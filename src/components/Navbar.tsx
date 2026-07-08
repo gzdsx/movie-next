@@ -1,22 +1,24 @@
 'use client';
 
-import Link from 'next/link';
-import {usePathname} from 'next/navigation';
-import { Search } from 'lucide-react';
+import {Link, usePathname} from '@/i18n/navigation';
+import {useTranslations} from 'next-intl';
+import {Search} from 'lucide-react';
 import {useState} from "react";
+import LanguageSwitcher from "@/components/frontend/LanguageSwitcher";
 
 const navItems = [
-    {name: '首页', href: '/'},
-    {name: '电影', href: '/film'},
-    {name: '电视剧', href: '/tv'},
-    {name: '综艺', href: '/variety'},
-    {name: '动漫', href: '/anime'},
-    {name: '纪录片', href: '/documentary'},
-    {name: '体育赛事', href: '/match'},
+    {key: 'home', href: '/'},
+    {key: 'movies', href: '/film'},
+    {key: 'tv', href: '/tv'},
+    {key: 'variety', href: '/variety'},
+    {key: 'anime', href: '/anime'},
+    {key: 'documentary', href: '/documentary'},
+    {key: 'sports', href: '/match'},
 ];
 
 const Navbar = () => {
     const pathname = usePathname();
+    const t = useTranslations('nav');
     const [searchQuery, setSearchQuery] = useState('');
 
     return (
@@ -41,7 +43,7 @@ const Navbar = () => {
                                         : 'text-gray-300 hover:text-white hover:bg-gray-800'
                                 }`}
                             >
-                                {item.name}
+                                {t(item.key)}
                             </Link>
                         ))}
                     </div>
@@ -54,7 +56,7 @@ const Navbar = () => {
                             className="hidden sm:flex items-center bg-gray-900 rounded-full px-4 py-2 border border-gray-800">
                             <input
                                 type="text"
-                                placeholder="搜索影片..."
+                                placeholder={t('searchPlaceholder')}
                                 defaultValue={searchQuery}
                                 name="q"
                                 onChange={(e) => setSearchQuery(e.target.value)}
@@ -64,6 +66,7 @@ const Navbar = () => {
                                 <Search className="w-4 h-4 text-gray-400"/>
                             </button>
                         </form>
+                        <LanguageSwitcher/>
                     </div>
                 </div>
             </div>

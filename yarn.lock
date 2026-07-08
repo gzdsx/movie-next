@@ -4333,10 +4333,10 @@ iconv-lite@^0.7.0, iconv-lite@~0.7.0:
   dependencies:
     safer-buffer ">= 2.1.2 < 3.0.0"
 
-icu-minify@^4.12.0, icu-minify@^4.9.2:
-  version "4.12.0"
-  resolved "https://registry.yarnpkg.com/icu-minify/-/icu-minify-4.12.0.tgz#b187caecaa4369187a9025c624f657bf78397488"
-  integrity sha512-zDmM05uav3t3+kxSfRrNlmyXOdj2b+uHA+p04CG32eJabtaHbugXujuL+YfRkwP9joAnf0Uh+RMGCKD5NLa5rQ==
+icu-minify@^4.13.1:
+  version "4.13.1"
+  resolved "https://mirrors.tencent.com/npm/icu-minify/-/icu-minify-4.13.1.tgz#684f0a8cd90d7dc69898e7eed89998de061c7757"
+  integrity sha512-nFYW2im0WJ3RUVZwabd71J8QTZRtkK1xxZBY7klg7a6KS/os17LZSj9q1VhbRSnk3S8Mv2I7F1izr/aEJ6cUsw==
   dependencies:
     "@formatjs/icu-messageformat-parser" "^3.4.0"
 
@@ -5228,24 +5228,24 @@ next-auth@^5.0.0-beta.30:
   dependencies:
     "@auth/core" "0.41.0"
 
-next-intl-swc-plugin-extractor@^4.9.2:
-  version "4.12.0"
-  resolved "https://registry.yarnpkg.com/next-intl-swc-plugin-extractor/-/next-intl-swc-plugin-extractor-4.12.0.tgz#a8710a0da49a2fa45bc66696975764cc83717b94"
-  integrity sha512-jUxVEu1Nryjt4YgaDktSys7ioOgQfcNPF/SF2dbPNxbVb6U+P1INRgHeCVN+EC59H2rnTFIQwbddmOCrUWFr3g==
+next-intl-swc-plugin-extractor@^4.13.1:
+  version "4.13.1"
+  resolved "https://mirrors.tencent.com/npm/next-intl-swc-plugin-extractor/-/next-intl-swc-plugin-extractor-4.13.1.tgz#660fd9d04bb82bc8ab1492c421c7bd4e276e1299"
+  integrity sha512-RhlH2DR1ViEXzcX7G3tDXAvzNrBL2Ph54Hq/q/9oP9eXQV/okh3UQpA/lx2k9U5Ck83CZOSgH0eFTNi5U+zyXw==
 
-next-intl@4.9.2:
-  version "4.9.2"
-  resolved "https://registry.yarnpkg.com/next-intl/-/next-intl-4.9.2.tgz#a5a279611197e8b5a3018ef8fd2999589315d345"
-  integrity sha512-AZoMRsVGLZczB2hisq1OTWmNAYAKwk/jaWH4+9pfl5TCG8kbILZZptZHux9zw7DyN1yzh6X7jmaQvoykHs9Y7Q==
+next-intl@^4.13.1:
+  version "4.13.1"
+  resolved "https://mirrors.tencent.com/npm/next-intl/-/next-intl-4.13.1.tgz#3a1d0bb74e008c16cb8ca3d1de625cff392e237a"
+  integrity sha512-aS8KTA+nNhSNJJBlIhxgvU135WzoObwzFwav4wTDti/Gmhxqe0fs/Q343igo8Z7HGqPB/xgmoagwySZAlHmIfA==
   dependencies:
     "@formatjs/intl-localematcher" "^0.8.1"
     "@parcel/watcher" "^2.4.1"
     "@swc/core" "^1.15.2"
-    icu-minify "^4.9.2"
+    icu-minify "^4.13.1"
     negotiator "^1.0.0"
-    next-intl-swc-plugin-extractor "^4.9.2"
+    next-intl-swc-plugin-extractor "^4.13.1"
     po-parser "^2.1.1"
-    use-intl "^4.9.2"
+    use-intl "^4.13.1"
 
 next@16.2.3:
   version "16.2.3"
@@ -6869,14 +6869,14 @@ uri-js@^4.2.2:
   dependencies:
     punycode "^2.1.0"
 
-use-intl@^4.9.2:
-  version "4.12.0"
-  resolved "https://registry.yarnpkg.com/use-intl/-/use-intl-4.12.0.tgz#1017700cf01a60caecc4f1625a934ee72503d832"
-  integrity sha512-r+qVb7UI1+kiOhjYsmsNUCY+jrnjVopwGeFlmMyQj4YInlwZzgMeMSv9n8MqnWWy77HL5BVM8K2WgX50SbtcpA==
+use-intl@^4.13.1:
+  version "4.13.1"
+  resolved "https://mirrors.tencent.com/npm/use-intl/-/use-intl-4.13.1.tgz#c020487b2e5a7871c1b4b2a878c8872cd2fc616a"
+  integrity sha512-UU5C3zAC7yVg3m7rq5C8VF5J5jhAfvS19Wi9bPNCB9xB7jQYBsUcrqfdxs4Mxl9XR3x6BDB5K++iAw7/rcm3gg==
   dependencies:
     "@formatjs/fast-memoize" "^3.1.0"
     "@schummar/icu-type-parser" "1.21.5"
-    icu-minify "^4.12.0"
+    icu-minify "^4.13.1"
     intl-messageformat "^11.1.0"
 
 use-sync-external-store@^1.4.0, use-sync-external-store@^1.6.0:

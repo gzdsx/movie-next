@@ -1,3 +1,5 @@
+import {Link} from '@/i18n/navigation';
+
 export interface Movie {
     id?: number;
     vid?: string;
@@ -15,7 +17,7 @@ export const MovieCard = ({movie = {}, linkTarget = "_blank"}: { movie: Movie, l
     return (
         <div>
             <div className="pt-[145%] relative overflow-hidden">
-                <a href={`/video/${movie.vid}`} title={`主演:${movie.actors}`} target={linkTarget}>
+                <Link href={`/video/${movie.vid}`} title={movie.actors} target={linkTarget}>
                     <img
                         src={movie.thumbnail}
                         alt={movie.title}
@@ -23,11 +25,11 @@ export const MovieCard = ({movie = {}, linkTarget = "_blank"}: { movie: Movie, l
                     />
                     <div
                         className="absolute bg-linear-to-t from-black/80 to-transparent bottom-0 w-full py-1.5 px-1 text-white text-right">{movie.remarks}</div>
-                </a>
+                </Link>
             </div>
             <div className="p-2">
                 <h3 className="text-sm font-semibold truncate text-center">
-                    <a href={`/video/${movie.vid}`} target={linkTarget} title={`主演:${movie.actors}`}>{movie.title}</a>
+                    <Link href={`/video/${movie.vid}`} target={linkTarget} title={movie.actors}>{movie.title}</Link>
                 </h3>
             </div>
         </div>
