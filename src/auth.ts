@@ -57,6 +57,6 @@ export const {handlers, auth} = NextAuth({
         signIn: '/login', // 自定义登录页面
         error: '/login',
     },
-    debug: true,
-    secret: process.env.NEXTAUTH_SECRET,
+    debug: false,
+    secret: process.env.AUTH_SECRET,
 });
