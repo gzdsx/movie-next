@@ -10,6 +10,7 @@ const navItems = [
     {key: 'home', href: '/'},
     {key: 'movies', href: '/film'},
     {key: 'tv', href: '/tv'},
+    {key: 'mini', href: '/mini'},
     {key: 'variety', href: '/variety'},
     {key: 'anime', href: '/anime'},
     {key: 'documentary', href: '/documentary'},
