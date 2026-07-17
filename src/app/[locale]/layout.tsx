@@ -7,8 +7,6 @@ import {Metadata} from 'next';
 import Script from 'next/script';
 import "./(frontend)/globals.css";
 
-export const dynamic = 'force-dynamic';
-
 export async function generateMetadata({
                                            params
                                        }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
