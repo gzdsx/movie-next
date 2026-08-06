@@ -263,7 +263,7 @@ export default function MoviesManagement() {
                     columns={columns}
                     loading={loading}
                     pagination={false}
-                    rowKey={record => 'movie_'+record.id}
+                    rowKey={record => record.id}
                 />
                 <div className={'flex justify-between items-center mt-4'}>
                     <div className={'grow flex flex-row gap-x-4'}>
