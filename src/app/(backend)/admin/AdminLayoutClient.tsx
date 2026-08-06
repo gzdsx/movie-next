@@ -18,6 +18,7 @@ import {
     FileTextOutlined,
     ToolOutlined, MailOutlined, QuestionOutlined,
     ReadOutlined, FormOutlined, UnorderedListOutlined,
+    PictureOutlined, AppstoreOutlined, FolderOutlined,
 } from '@ant-design/icons';
 import Link from 'next/link';
 import {usePathname} from 'next/navigation';
@@ -156,6 +157,23 @@ export default function AdminLayoutClient({
                     label: <Link href="/admin/settings/mail">{t('mailSettings')}</Link>,
                 }
             ],
+        },
+        {
+            key: 'other',
+            icon: <FolderOutlined/>,
+            label: t('otherManagement'),
+            children: [
+                {
+                    key: '/admin/materials',
+                    icon: <AppstoreOutlined/>,
+                    label: <Link href="/admin/materials">{t('materialManagement')}</Link>,
+                },
+                {
+                    key: '/admin/swipers',
+                    icon: <PictureOutlined/>,
+                    label: <Link href="/admin/swipers">{t('swiperManagement')}</Link>,
+                }
+            ]
         },
     ];
 
