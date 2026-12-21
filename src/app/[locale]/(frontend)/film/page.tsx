@@ -26,8 +26,8 @@ const getSlides = async () => {
     try {
         const res = await apiGet('/swipers/2/slides');
         return [...res.data.items];
-    }catch (e) {
-        console.log(e);
+    } catch (e:any) {
+        console.log('server error', e.message);
         return [];
     }
 };
@@ -37,7 +37,7 @@ const getMovies = async (page: number, params?: any) => {
         const offset = (page - 1) * 30;
         const res = await apiGet('/movies', {...params, type: 'film', offset, limit: 30});
         return res.data;
-    }catch (e) {
+    } catch (e) {
         console.log(e);
         return {items: [], total: 0};
     }
